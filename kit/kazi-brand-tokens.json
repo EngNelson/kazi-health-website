@@ -1,0 +1,65 @@
+{
+  "$description": "Kazi Health brand tokens (W3C Design Tokens format). Import with a tokens plugin into Figma variables.",
+  "brand": {
+    "teal": {
+      "500": {
+        "$value": "#0993A5",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#1FB5C8",
+        "$type": "color"
+      }
+    },
+    "green": {
+      "500": {
+        "$value": "#7DB92F",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#8CC63F",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#4D7C0F",
+        "$type": "color"
+      }
+    },
+    "navy": {
+      "800": {
+        "$value": "#1B2F3F",
+        "$type": "color"
+      }
+    },
+    "night": {
+      "900": {
+        "$value": "#0B1620",
+        "$type": "color"
+      }
+    },
+    "mist": {
+      "100": {
+        "$value": "#E6EEF2",
+        "$type": "color"
+      }
+    }
+  },
+  "logo": {
+    "clear-space": {
+      "$value": "1x plus-arm width",
+      "$type": "dimension"
+    },
+    "min-width-mark": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "min-width-horizontal": {
+      "$value": "120px",
+      "$type": "dimension"
+    },
+    "min-width-stacked": {
+      "$value": "160px",
+      "$type": "dimension"
+    }
+  }
+}

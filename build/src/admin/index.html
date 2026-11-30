@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Blog editor | Kazi Health</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="logo" href="../en/" aria-label="Kazi Health, home">Kazi Health</a>
+<div class="actions"><a class="chip-btn" href="../en/blog/">View public blog</a><button class="chip-btn" id="logout" type="button" hidden>Sign out</button></div></div></header>
+<main id="main" class="admin-shell">
+<div class="admin-top"><div><p class="eyebrow">KAZI HEALTH · PRIVATE EDITOR</p><h1>Blog editor</h1><p class="lead">Write once in English and French. Save a private draft or publish it to the website.</p></div><div class="login-actions"><button class="btn" data-login="google" type="button">Continue with Google</button><button class="chip-btn" data-login="facebook" type="button">Facebook</button><button class="chip-btn" data-login="linkedin" type="button">LinkedIn</button><button class="chip-btn" data-login="" type="button">More sign-in options</button></div></div>
+<p class="admin-status note-box" id="status" role="status">Checking editor connection…</p>
+<section class="admin-grid" id="editor-area" hidden>
+<div class="admin-card"><form class="admin-form" id="post-form">
+<div class="admin-pair"><div><label for="slug">Post URL slug</label><input id="slug" name="slug" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" required maxlength="80"></div><div><label for="date">Publish date</label><input id="date" name="date" type="date" required></div></div>
+<div class="admin-pair"><div><label for="tag">Topic</label><select id="tag" name="tag"><option value="company">Company</option><option value="product">Product</option><option value="safety">Safety</option></select></div><div><label for="art">Cover illustration</label><select id="art" name="art"><option value="remote">People and remote work</option><option value="devices">MindCare Connect</option><option value="finder">Emergency finder</option></select></div></div>
+<div class="admin-pair"><div><label for="titleEn">Title · English</label><input id="titleEn" name="titleEn" required maxlength="120"></div><div><label for="titleFr">Title · French</label><input id="titleFr" name="titleFr" required maxlength="120"></div></div>
+<div class="admin-pair"><div><label for="summaryEn">Short description · English</label><textarea class="summary" id="summaryEn" name="summaryEn" required maxlength="280"></textarea></div><div><label for="summaryFr">Short description · French</label><textarea class="summary" id="summaryFr" name="summaryFr" required maxlength="280"></textarea></div></div>
+<div class="admin-pair"><div><label for="bodyEn">Article · English</label><textarea id="bodyEn" name="bodyEn" required maxlength="40000" aria-describedby="writing-help"></textarea></div><div><label for="bodyFr">Article · French</label><textarea id="bodyFr" name="bodyFr" required maxlength="40000" aria-describedby="writing-help"></textarea></div></div>
+<p class="admin-help" id="writing-help">Plain text is safe by default. Separate paragraphs with a blank line. Use <code>## Heading</code> for a section heading, <code>- </code> for bullets, and <code>[source](https://example.com)</code> for a secure source link. HTML is not supported. Do not include patient details or private health information.</p>
+<div class="admin-actions"><button class="btn" type="submit" name="status" value="published">Request publication</button><button class="chip-btn" type="submit" name="status" value="draft">Save draft</button><button class="chip-btn" id="new-post" type="button">New post</button></div>
+</form><section aria-labelledby="preview-title"><h2 id="preview-title">Text preview</h2><div class="preview" id="preview">Start writing to preview your English and French article text.</div></section></div>
+<aside class="admin-card"><h2>Your posts</h2><p class="admin-help">Sign in with an approved social account; you do not need a GitHub account. Drafts stay in the private repository. Requesting publication opens a review pull request; merging it publishes the post.</p><div class="admin-list" id="posts"></div></aside>
+</section>
+</main>
+<script src="../assets/js/config.js"></script>
+<script src="admin.js" defer></script>
+</body></html>

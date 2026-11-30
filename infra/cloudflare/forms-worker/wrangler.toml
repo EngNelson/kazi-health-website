@@ -1,0 +1,46 @@
+name = "kazi-health-forms"
+main = "src/index.js"
+compatibility_date = "2026-11-02"
+workers_dev = false
+
+routes = [
+  { pattern = "api.kazihealthtechnologies.com", custom_domain = true }
+]
+
+[vars]
+PUBLIC_SITE_URL = "https://kazihealthtechnologies.com"
+ALLOWED_ORIGINS = "https://kazihealthtechnologies.com,https://www.kazihealthtechnologies.com"
+FORM_TO_EMAIL = ""
+FORM_FROM_EMAIL = ""
+FORM_FROM_NAME = "Kazi Health website"
+BREVO_NEWSLETTER_LIST_ID = ""
+BREVO_DOI_TEMPLATE_ID = ""
+CMS_AUTH0_DOMAIN = ""
+CMS_AUTH0_CLIENT_ID = ""
+CMS_REPO_OWNER = ""
+CMS_REPO_NAME = ""
+CMS_BRANCH = "main"
+CMS_DRAFT_BRANCH_PREFIX = "kazi-blog"
+CMS_GITHUB_APP_ID = ""
+CMS_GITHUB_INSTALLATION_ID = ""
+CMS_ALLOWED_EMAILS = ""
+CMS_ADMIN_URL = "https://kazihealthtechnologies.com/admin/"
+CMS_CALLBACK_URL = "https://api.kazihealthtechnologies.com/cms/callback"
+
+# Cloudflare Rate Limiting is approximate and scoped to each edge location.
+# Confirm these namespace IDs are unused in your account before the first deploy.
+[[ratelimits]]
+name = "FORM_RATE_LIMITER"
+namespace_id = "2026110201"
+
+  [ratelimits.simple]
+  limit = 120
+  period = 60
+
+[[ratelimits]]
+name = "EMAIL_RATE_LIMITER"
+namespace_id = "2026110202"
+
+  [ratelimits.simple]
+  limit = 4
+  period = 60

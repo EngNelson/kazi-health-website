@@ -1,0 +1,10 @@
+dist/
+__pycache__/
+*.pyc
+.dev.vars*
+.env.forms
+.dev.vars
+.env.forms
+.dev.vars
+.env.forms
+*.zip
